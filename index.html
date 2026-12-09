@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Victor Emmanuel Mercado | Operaciones, logística y datos</title>
-<meta name="description" content="CV de Victor Emmanuel Mercado. Casi 20 años en compras, logística y stock, con Excel, Power Query y herramientas web. Comodoro Rivadavia, Chubut.">
+<meta name="description" content="CV de Victor Emmanuel Mercado. 20 años en compras, logística y stock, con Excel, Power Query y herramientas web. Comodoro Rivadavia, Chubut.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#E9EEF0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F1A22" media="(prefers-color-scheme: dark)">
@@ -13,7 +13,7 @@
 <meta property="og:locale" content="es_AR">
 <meta property="og:url" content="https://emma87cr.github.io/miPerfil/">
 <meta property="og:title" content="Victor Emmanuel Mercado | Operaciones, logística y datos">
-<meta property="og:description" content="Casi 20 años en compras, logística y stock. Excel, Power Query y herramientas web. Comodoro Rivadavia, Chubut.">
+<meta property="og:description" content="20 años en compras, logística y stock. Excel, Power Query y herramientas web. Comodoro Rivadavia, Chubut.">
 <meta property="og:image" content="https://emma87cr.github.io/miPerfil/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2314232E'/%3E%3Crect x='10' y='46' width='44' height='6' fill='%23B7864A'/%3E%3Ctext x='32' y='40' font-family='Arial Narrow,Arial,sans-serif' font-weight='700' font-size='30' fill='%23E9EEF0' text-anchor='middle'%3EVM%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Victor Emmanuel Mercado","jobTitle":"Compras, administración y logística","worksFor":{"@type":"Organization","name":"Fajardo e Hijos S.A. (Triax)"},"address":{"@type":"PostalAddress","addressLocality":"Comodoro Rivadavia","addressRegion":"Chubut","addressCountry":"AR"},"email":"mailto:vem696@gmail.com","url":"https://emma87cr.github.io/miPerfil/","sameAs":["https://github.com/eMMa87CR","https://www.linkedin.com/in/victor-emmanuel-mercado-27250817a/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Victor Emmanuel Mercado","jobTitle":"Compras, administración y logística","worksFor":{"@type":"Organization","name":"Fajardo e Hijos S.A. (Triax)"},"address":{"@type":"PostalAddress","addressLocality":"Comodoro Rivadavia","addressRegion":"Chubut","addressCountry":"AR"},"email":"vem696@gmail.com","url":"https://emma87cr.github.io/miPerfil/","sameAs":["https://github.com/eMMa87CR","https://www.linkedin.com/in/victor-emmanuel-mercado-27250817a/"]}
 </script>
 <script>try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -170,6 +170,106 @@ details p{color:var(--muted);margin:8px 0 0;max-width:40em}
 .contact-list a:hover span{color:var(--carton)}
 footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
+/* ===== rediseño visual ===== */
+:root{--r:18px;--sombra:0 1px 2px rgba(20,35,46,.06),0 12px 32px -12px rgba(20,35,46,.22);--grad:linear-gradient(135deg,#2F5D7C 0%,#3f8aa6 55%,#B7864A 130%);--glow:rgba(63,138,166,.22);--gt:var(--grad)}
+:root[data-theme="dark"]{--gt:linear-gradient(135deg,#9CC7E3 0%,#6fc0d4 55%,#E0B77C 120%);--sombra:0 1px 2px rgba(0,0,0,.4),0 14px 36px -12px rgba(0,0,0,.6);--glow:rgba(127,176,208,.16)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--gt:linear-gradient(135deg,#9CC7E3 0%,#6fc0d4 55%,#E0B77C 120%);--sombra:0 1px 2px rgba(0,0,0,.4),0 14px 36px -12px rgba(0,0,0,.6);--glow:rgba(127,176,208,.16)}}
+body{background:var(--viento);counter-reset:sec}
+.top{background:color-mix(in srgb,var(--viento) 82%,transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.brand{background:var(--gt);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:26px}
+.links a{border-radius:999px;padding:7px 14px;border-bottom:0}
+.links a:hover,.links a[aria-current="true"]{background:var(--celda);border-bottom:0}
+.theme{border-radius:50%}
+.btn{border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--sombra)}
+.btn.main{background:var(--grad);border-color:transparent;color:#fff}
+.btn.main:hover{background:var(--grad);border-color:transparent;filter:brightness(1.08)}
+
+/* portada */
+.hero-bg{position:relative;isolation:isolate;overflow:hidden}
+.hero-bg::before{content:"";position:absolute;inset:-20% -10% auto auto;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 65%);z-index:-1}
+.hero-bg::after{content:"";position:absolute;left:-200px;bottom:-260px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(183,134,74,.18),transparent 65%);z-index:-1}
+.hero{padding:88px 0 96px}
+h1{background:var(--gt);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-2px;padding-bottom:.08em}
+.place{display:inline-block;background:var(--celda);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.role{color:var(--tinta)}
+.facts{border:0;gap:12px}
+.facts li,.facts li+li{padding:16px 18px;border:1px solid var(--linea);border-radius:14px;background:var(--remito);box-shadow:var(--sombra)}
+.matrix-panel{border:1px solid var(--linea);border-radius:24px;box-shadow:var(--sombra);padding:26px;transform:rotate(1.2deg);transition:transform .4s}
+.matrix-panel:hover{transform:rotate(0)}
+.cell{border-radius:8px}
+.cell.filled{background:var(--grad)}
+
+/* secciones */
+.section{border-top:0;padding:96px 0}
+.section:nth-of-type(even){background:linear-gradient(180deg,transparent,var(--celda) 14%,var(--celda) 86%,transparent)}
+.sec h2{position:relative;padding-top:56px}
+.sec h2::before{counter-increment:sec;content:"0" counter(sec);position:absolute;top:0;left:0;font:700 64px/1 var(--display);color:transparent;-webkit-text-stroke:1.5px var(--carton)}
+.sec h2::after{content:"";display:block;width:56px;height:5px;border-radius:3px;background:var(--grad);margin-top:14px}
+.contact .sec h2::before{-webkit-text-stroke-color:var(--cierre-muted)}
+.when{border-radius:999px;padding:5px 14px;background:var(--grad);color:#fff}
+
+/* experiencia */
+dl.ledger{border:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ledger .row{display:block;padding:22px;border:1px solid var(--linea);border-radius:var(--r);background:var(--remito);box-shadow:var(--sombra);transition:transform .25s,border-color .25s;border-bottom:1px solid var(--linea)}
+.ledger .row:hover{transform:translateY(-4px);border-color:var(--mar)}
+.ledger .row:first-child{grid-column:1/-1;border-top:4px solid var(--carton)}
+.ledger dt{margin-bottom:6px;color:var(--mar)}
+.note{border-left:0;background:var(--hueco);color:var(--hueco-tx);border-radius:14px;padding:16px 20px}
+
+/* herramientas */
+table.tools,.tools tbody{display:block;border:0}
+.tools tbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tools tr{display:block;padding:24px;border:1px solid var(--linea);border-radius:var(--r);background:var(--remito);box-shadow:var(--sombra);position:relative;overflow:hidden;transition:transform .25s}
+.tools tr::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--grad)}
+.tools tr:hover{transform:translateY(-4px)}
+.tools th,.tools td{display:block;width:auto;padding:0;border:0}
+.tools th{margin-bottom:8px}
+.tools td .stack{display:inline-block;margin-top:6px;background:var(--celda);border-radius:999px;padding:4px 12px;font-size:14px}
+.support{border:1px solid var(--cierre-linea);border-radius:var(--r);background:var(--cierre);color:var(--cierre-tx);box-shadow:var(--sombra)}
+.support p{color:var(--cierre-muted)}
+
+/* proyectos */
+.projgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.proj,.proj+.proj{border:1px solid var(--linea);border-radius:22px;padding:28px;background:var(--remito);box-shadow:var(--sombra);position:relative;overflow:hidden;transition:transform .25s,border-color .25s}
+.proj::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--grad)}
+.proj:hover{transform:translateY(-5px);border-color:var(--mar)}
+.proj:first-child{grid-column:1/-1}
+.tools tr:last-child:nth-child(odd){grid-column:1/-1}
+.proj .stack{display:inline-block;background:var(--celda);border-radius:999px;padding:4px 12px;font-size:14px}
+.proj .link{border:0;background:var(--celda);border-radius:999px;padding:8px 16px}
+.proj .link:hover{background:var(--carton);color:#fff}
+.proj .link+.link{margin-left:8px}
+summary{color:var(--mar)}
+
+/* formación */
+.edu{border:0;display:grid;gap:14px}
+.edu li{border:1px solid var(--linea);border-radius:var(--r);background:var(--remito);padding:20px 24px;box-shadow:var(--sombra);position:relative;overflow:hidden}
+.edu li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--grad)}
+.edu .y{color:var(--mar)}
+
+/* contacto */
+.contact{background:radial-gradient(900px 500px at 85% 0%,rgba(63,138,166,.28),transparent 60%),var(--cierre)}
+.contact-list{border:0;display:grid;gap:12px}
+.contact-list li{border:1px solid var(--cierre-linea);border-radius:var(--r);transition:transform .2s,border-color .2s}
+.contact-list li:hover{transform:translateX(6px);border-color:var(--carton)}
+.contact-list a{padding:20px 24px}
+
+/* aparición al hacer scroll */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.matrix-panel{transition:none}}
+@media(max-width:920px){
+  .hero{padding:56px 0 64px}
+  .matrix-panel{transform:none}
+  .sec h2::before{font-size:52px}
+}
+@media(max-width:640px){
+  dl.ledger,.tools tbody,.projgrid{grid-template-columns:1fr}
+  .links a{padding:6px 9px}
+  .facts{grid-template-columns:1fr}
+  .facts li,.facts li+li{padding:12px 16px}
+}
 @media(max-width:920px){
   .hero{grid-template-columns:1fr;gap:44px;padding:48px 0 56px}
   .sec{grid-template-columns:1fr;gap:26px}
@@ -212,6 +312,18 @@ footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-con
   .contact-list a{padding:6px 0}
   .contact-list small{color:#555}
   .support,.proj,.edu li{break-inside:avoid}
+  *{box-shadow:none!important;transform:none!important}
+  .js .rv{opacity:1!important}
+  h1,.brand{background:none;-webkit-text-fill-color:#111;color:#111}
+  .sec h2::before,.sec h2::after,.proj::before,.tools tr::before,.edu li::before{display:none}
+  .sec h2{padding-top:0}
+  .section:nth-of-type(even){background:none}
+  .hero-bg::before,.hero-bg::after{display:none}
+  dl.ledger,.tools tbody,.projgrid{display:block}
+  .ledger .row,.tools tr,.proj,.edu li{border-radius:0;margin-bottom:6px}
+  .support{background:#fff;color:#111}.support p{color:#444}
+  .when{background:none;color:#111;padding:0}
+  .contact-list{display:block}.contact-list li{border:0;border-bottom:1px solid #bbb;border-radius:0}
 }
 </style>
 </head>
@@ -237,20 +349,20 @@ footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-con
 </header>
 
 <main id="contenido">
-<div class="wrap">
+<div class="hero-bg"><div class="wrap">
   <section class="hero" id="inicio" aria-labelledby="nombre">
     <div>
       <p class="place">Comodoro Rivadavia, Chubut, Argentina</p>
       <h1 id="nombre">Victor Emmanuel Mercado</h1>
       <p class="role">Operaciones, logística y datos.</p>
-      <p class="intro">Casi 20 años en compras, stock y depósito. Uso Excel, Power Query y herramientas web para organizar información, acompañar decisiones y mejorar procesos.</p>
+      <p class="intro">20 años en compras, stock y depósito. Uso Excel, Power Query y herramientas web para organizar información, acompañar decisiones y mejorar procesos.</p>
       <div class="actions">
         <a class="btn main" href="#contacto">Contactarme</a>
         <a class="btn" href="https://www.linkedin.com/in/victor-emmanuel-mercado-27250817a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="btn" href="https://github.com/eMMa87CR" target="_blank" rel="noopener noreferrer">GitHub</a>
         <button class="btn" id="print-cv" type="button">Guardar como PDF</button>
       </div>
-      <p class="print-contact">vem696@gmail.com · +54 2974 322048 · linkedin.com/in/victor-emmanuel-mercado-27250817a · github.com/eMMa87CR</p>
+      <p class="print-contact">vem696@gmail.com · linkedin.com/in/victor-emmanuel-mercado-27250817a · github.com/eMMa87CR</p>
       <ul class="facts">
         <li><strong>Desde 2006</strong><span>en Fajardo e Hijos S.A. (Triax)</span></li>
         <li><strong>11</strong><span>sucursales con datos de ventas, stock e ingresos</span></li>
@@ -265,7 +377,7 @@ footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-con
       <div class="legend"><span>Talles sin stock: <strong id="huecos">0</strong></span><span>Cubiertos con transferencias</span></div>
     </aside>
   </section>
-</div>
+</div></div>
 
 <section id="experiencia" class="section">
   <div class="wrap sec">
@@ -316,7 +428,7 @@ footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-con
       <h2>Proyectos</h2>
       <p class="lead">Herramientas para el trabajo diario y sitios web. Los repositorios están en <a href="https://github.com/eMMa87CR" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
     </div>
-    <div>
+    <div class="projgrid">
       <article class="proj">
         <h3>Stock, ventas y reposición</h3>
         <p>Integración de reportes para consultar existencias, revisar rotación y preparar movimientos de mercadería entre sucursales.</p>
@@ -334,6 +446,11 @@ footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-con
         <p>Sitio institucional de una farmacia de Comodoro Rivadavia, con inicio, nosotros, servicios, consejos y contacto. Lo reorganicé sobre el sitio original, manteniendo sus contenidos e imágenes.</p>
         <p class="stack">HTML, SCSS, JavaScript</p>
         <a class="link" href="https://emma87cr.github.io/farmacia-roca-web/" target="_blank" rel="noopener noreferrer">Ver sitio en línea</a><a class="link" href="https://github.com/eMMa87CR/farmacia-roca-web" target="_blank" rel="noopener noreferrer">Ver código en GitHub</a>
+      </article>
+      <article class="proj">
+        <h3>Ikistore, página de prueba de una tienda</h3>
+        <p>Página de prueba de una tienda en línea. El carrito de compras es la próxima etapa.</p>
+        <a class="link" href="https://emma87cr.github.io/ikistore-web/" target="_blank" rel="noopener noreferrer">Ver sitio en línea</a>
       </article>
       <article class="proj">
         <h3>Tienda con carrito en JavaScript</h3>
@@ -367,7 +484,6 @@ footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-con
     </div>
     <ul class="contact-list">
       <li><a href="mailto:vem696@gmail.com"><small>Email</small><span>vem696@gmail.com</span></a></li>
-      <li><a href="tel:+542974322048"><small>Teléfono</small><span>+54 2974 322048</span></a></li>
       <li><a href="https://www.linkedin.com/in/victor-emmanuel-mercado-27250817a/" target="_blank" rel="noopener noreferrer"><small>Perfil profesional</small><span>LinkedIn</span></a></li>
       <li><a href="https://github.com/eMMa87CR" target="_blank" rel="noopener noreferrer"><small>Código y proyectos</small><span>github.com/eMMa87CR</span></a></li>
     </ul>
@@ -375,7 +491,7 @@ footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-con
 </section>
 </main>
 
-<footer class="wrap"><span>© 2026 Victor Emmanuel Mercado</span><span>Actualizado en octubre de 2026</span></footer>
+<footer class="wrap"><span>© 2026 Victor Emmanuel Mercado</span><span>Actualizado en diciembre de 2026</span></footer>
 
 <script>
 (function(){
@@ -412,6 +528,14 @@ footer{padding:22px 0;font-size:14px;color:var(--muted);display:flex;justify-con
       setTimeout(step,420);
     },900);
   }
+  document.documentElement.classList.add('js');
+  var rv=[].slice.call(document.querySelectorAll('.ledger .row,.tools tr,.support,.proj,.edu li,.contact-list li,.facts li'));
+  rv.forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=(i%3)*90+'ms'});
+  if('IntersectionObserver' in window){
+    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}})},{threshold:.12});
+    rv.forEach(function(e){ro.observe(e)});
+  }else rv.forEach(function(e){e.classList.add('in')});
+  window.addEventListener('beforeprint',function(){rv.forEach(function(e){e.classList.add('in')})});
   document.getElementById('print-cv').addEventListener('click',function(){window.print()});
 
   var root=document.documentElement,btn=document.getElementById('theme');
